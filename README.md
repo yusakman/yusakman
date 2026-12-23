@@ -1,15 +1,21 @@
 ### Hi there, I'm Yusakman 👋
 
-I'm a frontend & blockchain developer.
+I'm a fullstack developer building toward agentic engineering.
 
-> I believe blockchain is the most disruptive invention since the
-> internet. It holds vast promise for every business, society, and us
-> individually. And will have a powerful impact in the next few decades. That's the reason why I'm 100% into the blockchain. I learn to program so I can build something and contribute to the blockchain ecosystem.
+> AI agents are changing how software gets built, and what software
+> can do. I want to build products that don't just respond to clicks,
+> but plan, act, and get real work done for people.
+
+- 🤖 Currently building Ngepost.com, an agentic social media management engine for small businesses
+- 🧱 Background in frontend and blockchain
+- 🌱 Exploring agent workflows, tool use, and LLM-powered automation
 
 💻 **Languanges**
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![Blood](https://img.shields.io/badge/blood-%238B0000.svg?style=for-the-badge)
 ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
